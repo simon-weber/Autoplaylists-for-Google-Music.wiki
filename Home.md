@@ -1,7 +1,7 @@
 # Autoplaylists for Google Music™
 
 Hi! Here you'll find ways to get support for the Chrome extension.
-If you're not a user, you probably want to look at [the project homepage](https://github.com/simon-weber/Autoplaylists-for-Google-Music) instead.
+If you're not a user, you probably want to look at [the project homepage](https://autoplaylists.simon.codes) instead.
 
 Here are the different methods of support we have:
 
