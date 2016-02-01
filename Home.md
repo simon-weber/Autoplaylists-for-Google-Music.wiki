@@ -3,7 +3,7 @@
 Hi! Here you'll find ways to get support for the Chrome extension.
 If you're not a user, you probably want to look at [the project homepage](https://autoplaylists.simon.codes) instead.
 
-Here are the different methods of support we have:
+Here's how you can get help:
 
 #### Find more details
 For answers to common questions, see [the faq](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki/Frequently-Asked-Questions). Questions around the features of different versions and how to upgrade are addressed in the [Versions and Upgrading](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki/Frequently-Asked-Questions#versions-and-upgrading) section.
