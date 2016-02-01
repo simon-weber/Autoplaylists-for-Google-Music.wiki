@@ -6,7 +6,7 @@ If you're not a user, you probably want to look at [the project homepage](https:
 Here are the different methods of support we have:
 
 #### Find more details
-For answers to common questions, see the faq. Questions around the features of different versions and how to upgrade are addressed in the versions/upgrading section.
+For answers to common questions, see [the faq](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki/Frequently-Asked-Questions). Questions around the features of different versions and how to upgrade are addressed in the [Versions and Upgrading](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki/Frequently-Asked-Questions#versions-and-upgrading) section.
 
 #### Get in touch
 To suggest a feature, ask a question not addressed in the faq, or chat with other users, please [send a post to the mailing list](https://groups.google.com/forum/#!forum/autoplaylists-for-google-music).
