@@ -16,6 +16,12 @@ If you're logged in to Chrome, your autoplaylist definitions will be synced acro
 
 It shouldn't cause problems to have multiple copies of the extension running at a time.
 
+##### Can I sync while I'm away from my computer?
+
+Yes, but you'll need to leave Chrome running and a tab open.
+
+This limitation is on Google's end -- there's not currently a safe way for one of my servers to access your library.
+
 ## Versions and Upgrading
 
 ##### What are the differences between the versions?
