@@ -2,6 +2,20 @@
 
 Here are answers to some common questions about the extension:
 
+## Syncing
+
+##### When does syncing happen?
+
+Syncing happens whenever you have a Google Music tab open, even if you haven't clicked the page action recently.
+
+It will continue to sync as long as Chrome is running and your session hasn't expired. For best results, keep the tab open.
+
+##### What happens if I use the extension from more than one place?
+
+If you're logged in to Chrome, your autoplaylist definitions will be synced across computers.
+
+It shouldn't cause problems to have multiple copies of the extension running at a time.
+
 ## Versions and Upgrading
 
 ##### What are the differences between the versions?
