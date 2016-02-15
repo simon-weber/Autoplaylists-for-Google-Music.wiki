@@ -43,3 +43,27 @@ There are two steps:
 If you have more than one autoplaylist, all but the first will become "locked". Locked autoplaylists will not sync to Google Music and cannot be edited, but can be deleted if you choose. They can still be listened to on Google Music despite them not syncing.
 
 If you choose to upgrade again, any locked autoplaylists will become unlocked and immediately begin syncing again.
+
+## Privacy and Security
+
+##### What am I authorizing the extension to do when I install it?
+
+The [extension manifest](https://github.com/simon-weber/Autoplaylists-for-Google-Music/blob/master/src/manifest.json) will prompt you for access to:
+* cookies on play.google.com/music and googleapis.com: to update playlists on your behalf.
+* your Google id and email: to group error reports by user. I will never use this for anything but grouping errors.
+* store data on your computer: to persist your playlist definitions and settings, as well as cache your library locally.
+
+##### How do you access my Google Music library?
+
+Securely through the [chrome.cookies](https://developer.chrome.com/extensions/cookies) extension api, which you are prompted to allow during installation.
+
+Your library is only ever accessed by your own computers. On Google's end, it appears as though you are maintaining your autoplaylists manually.
+
+##### Do you send any of my information to third parties?
+
+Yes. Here's what's sent to whom:
+
+* when errors occur: your Google identity, the version of the extension, and details on the error are sent to [Sentry](https://getsentry.com).
+* when various app events (like syncing) occur: a non-identifying id and the version of the extension are sent to [Google Analytics](https://www.google.com/analytics).
+
+As required by the [Google Analytics Policy](https://developers.google.com/analytics/devguides/collection/protocol/policy), you may opt out of app event reporting by visiting chrome-extension://blbompphddfibggfmmfcgjjoadebinem/html/privacy.html after installation. I urge you to leave reporting enabled: it's very difficult for me to find and resolve bugs without it.
