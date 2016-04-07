@@ -11,3 +11,5 @@ The extension logs all sorts of useful information while running. To check the l
 * in the new window, click the "console" tab
 
 If there were errors or warnings, the top right-hand corner will have markings like :negative_squared_cross_mark: and :warning: respectively. If you see these, you can use the funnel button in the top-left corner and click "Errors" or "Warnings" to filter them out from everything else.
+
+If you'd like to save the logs to a file, right click anywhere in the console and click "save as".
