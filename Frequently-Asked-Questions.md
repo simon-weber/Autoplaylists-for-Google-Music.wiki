@@ -6,9 +6,9 @@ Here are answers to some common questions about the extension:
 
 ##### When does syncing happen?
 
-Syncing happens whenever you have a Google Music tab open, even if you haven't clicked the page action recently.
+Syncing happens in the background whenever you have a Google Music tab open, even if you haven't clicked the page action recently. Playlist updates will be available in the web ui without refreshing the page. There's no need to have the extension tab open to sync.
 
-It will continue to sync as long as Chrome is running and your session hasn't expired. For best results, keep the tab open.
+Behind the scenes, sync is triggered whenever you update or create a playlist definition, as well as periodically. You can disable periodic syncing or sync less often through the settings menu, which can be helpful if you find syncing is slowing down the web interface.
 
 ##### What happens if I use the extension from more than one place?
 
