@@ -1,0 +1,1 @@
+Please see the [Privacy and Security section of the FAQ](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki/Frequently-Asked-Questions#privacy-and-security).
