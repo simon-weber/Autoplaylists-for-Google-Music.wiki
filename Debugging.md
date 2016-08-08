@@ -13,3 +13,23 @@ The extension logs all sorts of useful information while running. To check the l
 If there were errors or warnings, the top right-hand corner will have markings like :negative_squared_cross_mark: and :warning: respectively. If you see these, you can use the funnel button in the top-left corner and click "Errors" or "Warnings" to filter them out from everything else.
 
 If you'd like to save the logs to a file, right click anywhere in the console and click "save as".
+
+##### Manually making queries
+
+There's a hidden interface that lets you execute a custom query against your library.
+This is useful if you're trying to find more information about a particular set of songs, or just curious about your library.
+
+To use it:
+
+* open the extension through the page action
+* manually navigate to chrome-extension://blbompphddfibggfmmfcgjjoadebinem/html/debug.html
+* change the code as you wish and hit "run"
+* if desired, click "Column Visibility" to show/hide columns, or click a column header to sort by it
+
+The querying language is similar to SQL and described fully [here](https://github.com/google/lovefield/blob/master/docs/spec/04_query.md#411-filters). Here are some example queries:
+
+* all tracks: no changes required; just hit run.
+* all tracks of artist Amorphis: change `where()` to `where(Track.artist.eq('Amorphis'))`
+* all tracks of artist Amorphis and album Skyforger: `where(Lf.op.and(Track.artist.eq('Amorphis'), Track.album.eq('Skyforger')))`
+
+Note that more fields are available through this interface than the normal querying interface; you can find them listed in [track.js](https://github.com/simon-weber/Autoplaylists-for-Google-Music/blob/master/src/js/track.js).
