@@ -12,7 +12,7 @@ Behind the scenes, sync is triggered whenever you update or create a playlist de
 
 If you're logged in to Chrome, your autoplaylist definitions will be synced across computers.
 
-It shouldn't cause problems to have multiple copies of the extension running at a time.
+Try to avoid running multiple copies of the extension at once, though. This can cause autoplaylists to update slowly or incorrectly.
 
 ##### Can I sync while I'm away from my computer?
 
