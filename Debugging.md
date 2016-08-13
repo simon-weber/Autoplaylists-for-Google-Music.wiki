@@ -1,5 +1,3 @@
-# Debugging
-
 Since this extension is an unofficial client, things can sometimes break unexpectedly. This page can help you figure out what's going wrong.
 
 ##### Viewing your logs
