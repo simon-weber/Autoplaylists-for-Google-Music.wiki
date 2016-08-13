@@ -1,5 +1,3 @@
-# FAQ
-
 Here are answers to some common questions about the extension:
 
 ## Syncing
