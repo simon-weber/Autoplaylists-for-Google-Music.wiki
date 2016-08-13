@@ -23,4 +23,4 @@ Random sorting can be applied after another sort to interesting effect.
 
 For example, sorting by album and then random yields shuffled tracks from album 1, then shuffled tracks from album 2, etc.
 
-On the other hand, sorts applied _after_ random usually have no impact. This is because the random sort is usually a total ordering, leaving no ambiguity for the next sort to change. Think of this like sorting by title, then album: since titles will usually be unique, sorting by album doesn't change the result.
+On the other hand, sorts applied _after_ random usually have no impact. This is because the random sort is usually a total ordering, leaving no ambiguity for the next sort to change. Think of this like sorting by title, then album: since titles will usually be unique, sorting by album within each title doesn't change the result.
