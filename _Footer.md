@@ -1,1 +1,1 @@
-Install at https://autoplaylists.simon.codes.
+<center>Install at https://autoplaylists.simon.codes.</center>
