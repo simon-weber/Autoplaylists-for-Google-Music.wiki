@@ -12,6 +12,16 @@ If there were errors or warnings, the top right-hand corner will have markings l
 
 If you'd like to save the logs to a file, right click anywhere in the console and click "save as".
 
+##### Reloading the extension
+
+If the extension gets into a weird state, it can sometimes help to manually reload it.
+
+To do this:
+* navigate to chrome://extensions
+* uncheck "enabled" next to the Autoplaylists entry
+* check "enabled" again
+* refresh any existing Google Music tabs
+
 ##### Manually making queries
 
 There's a hidden interface that lets you execute a custom query against your library.
