@@ -1,0 +1,1 @@
+Install at https://autoplaylists.simon.codes.
