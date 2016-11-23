@@ -47,14 +47,17 @@ If you choose to upgrade again, any locked autoplaylists will become unlocked an
 ##### What am I authorizing the extension to do when I install it?
 
 The [extension manifest](https://github.com/simon-weber/Autoplaylists-for-Google-Music/blob/master/src/manifest.json) will prompt you for access to:
-* play.google.com/music and googleapis.com: to update playlists on your behalf.
+* your Google Play Music library, play.google.com/music and googleapis.com: to update playlists on your behalf.
+* your Chrome Extensions: to tell if you're a paying user.
 * your Google id and email: to group error reports by user. I will never use this for anything but grouping errors.
 * store data on your computer: to persist your playlist definitions and settings, as well as cache your library locally.
 * google-analytics.com: to report anonymous usage information. This is explained in detail [below](#do-you-send-any-of-my-information-to-third-parties).
 
 ##### How do you access my Google Music library?
 
-Securely through the Chrome [Cross-Origin XMLHttpRequest](https://developer.chrome.com/extensions/xhr) extension api, which you are prompted to allow during installation. Your Google authorization cookies are never read by the extension; Chrome attaches them automatically.
+In two different ways:
+* through the Chrome [Cross-Origin XMLHttpRequest](https://developer.chrome.com/extensions/xhr) extension api, which you are prompted to allow during installation. Your Google authorization cookies cannot be read by the extension; Chrome attaches them automatically.
+* through [OAuth2](https://developers.google.com/identity/protocols/OAuth2), which you are prompted for when first running the extension.
 
 Your library is only ever accessed by your own computers. On Google's end, it appears as though you are maintaining your autoplaylists manually.
 
