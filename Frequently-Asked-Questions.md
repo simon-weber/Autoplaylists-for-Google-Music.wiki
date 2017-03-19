@@ -8,6 +8,8 @@ Syncing happens in the background whenever you have a Google Music tab open, eve
 
 Behind the scenes, sync is triggered whenever you update or create a playlist definition, as well as periodically. You can disable periodic syncing or sync less often through the settings menu, which can be helpful if you find syncing is slowing down the web interface.
 
+Alternatively, you can manually control syncing by setting your sync period setting to zero and clicking the "sync now" button from time to time.
+
 ##### What happens if I use the extension from more than one place?
 
 If you're logged in to Chrome, your autoplaylist definitions will be synced across computers.
