@@ -18,7 +18,7 @@ Try to avoid running multiple copies of the extension at once, though. This can 
 
 ##### Can I sync while I'm away from my computer?
 
-Yes, but you'll need to leave Chrome running and a tab open.
+Yes, but you'll need to leave Chrome running and a Google Music tab open.
 
 This limitation is on Google's end -- there's not currently a safe way for one of my servers to access your library.
 
