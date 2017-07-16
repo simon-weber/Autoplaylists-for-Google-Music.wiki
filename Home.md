@@ -4,7 +4,7 @@ Hi! Here you'll find more details on the extension and ways to get help.
 If you're not a user, you probably want to look at [the project homepage](https://autoplaylists.simon.codes) instead.
 
 #### Stay up to date
-To receive announcements about new features or major improvements, join [the announcement mailing list](https://groups.google.com/forum/#!forum/autoplaylists-for-google-music-announcements). 
+To receive announcements about new features or major improvements, join [the announcement mailing list](http://eepurl.com/cWe_bf). 
 
 #### Find more details
 For answers to common questions, see [the faq](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki/Frequently-Asked-Questions). Questions around the features of different versions and how to upgrade are addressed in the [Versions and Upgrading](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki/Frequently-Asked-Questions#versions-and-upgrading) section.
