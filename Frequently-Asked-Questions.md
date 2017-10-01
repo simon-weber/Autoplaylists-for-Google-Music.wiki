@@ -28,7 +28,7 @@ This limitation is on Google's end -- there's not currently a safe way for one o
 
 There are two versions:
 * free: limited to a single autoplaylist, but otherwise fully functional.
-* full: supports unlimited autoplaylists.
+* full: supports unlimited autoplaylists. Active as a free trial for one week after installing.
 
 There's also a special version given to open source contributors that lets them toggle between the full and free version. This is partly practical (so they can test their changes), and partly a gift for their contribution.
 
@@ -38,11 +38,15 @@ There are two steps:
 * first, [buy the extension on the Chrome Web Store](https://chrome.google.com/webstore/detail/autoplaylists-for-google/blbompphddfibggfmmfcgjjoadebinem).
 * then, click the "I bought the full version" button and accept the authorization prompt.
 
-##### What happens if I downgrade from the full version?
+##### What happens when my trial expires or I downgrade from the full version?
 
-If you have more than one autoplaylist, all but the first will become "locked". Locked autoplaylists will not sync to Google Music and cannot be edited, but can be deleted if you choose. They can still be listened to on Google Music despite them not syncing.
+If you have more than one autoplaylist, all but the first will become "locked". Locked autoplaylists will not sync to Google Music and cannot be edited, but may still be deleted. They can still be listened to on Google Music despite them not syncing.
 
 If you choose to upgrade again, any locked autoplaylists will become unlocked and immediately begin syncing again.
+
+##### How do I cancel my subscription?
+
+Visit Google Payment's [subscription page](https://payments.google.com/payments/home#subscriptionsAndServices), then hit "manage" and "cancel".
 
 ## Privacy and Security
 
