@@ -22,6 +22,12 @@ Yes, but you'll need to leave Chrome running and a Google Music tab open.
 
 This limitation is on Google's end -- there's not currently a safe way for one of my servers to access your library.
 
+##### What song metadata can be used in autoplaylists?
+
+The extension can access anything Google's web interface can. This includes obvious fields like artist and album, as well as more subtle ones like the date a song was last played. For a complete list, scroll down to [`exports.fields`](https://github.com/simon-weber/Autoplaylists-for-Google-Music/blob/master/src/js/track.js) in the code.
+
+Songs can also be filtered by their presence in playlists (both normal Google playlists and other autoplaylists). For example, you could define a few autoplaylists to contain songs from individual genres, then create another that combines them and adds additional filtering.
+
 ## Versions and Upgrading
 
 ##### What are the differences between the versions?
