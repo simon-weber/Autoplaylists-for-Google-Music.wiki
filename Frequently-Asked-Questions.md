@@ -2,13 +2,17 @@ Here are answers to some common questions about the extension:
 
 ## Syncing
 
+##### What is syncing?
+
+Syncing refers to the extension changing your Google playlists so that they match your autoplaylists.
+
 ##### When does syncing happen?
 
-Syncing happens in the background whenever you have a Google Music tab open, even if you haven't clicked the page action recently. Playlist updates will be available in the web ui without refreshing the page. There's no need to have the extension tab open to sync.
+Syncing happens automatically whenever you have a Google Music tab open, even if you haven't opened the extension recently. Playlist updates will be available in Google's web ui without refreshing the page.
 
-Behind the scenes, sync is triggered whenever you update or create a playlist definition, as well as periodically. You can disable periodic syncing or sync less often through the settings menu, which can be helpful if you find syncing is slowing down the web interface.
+By default, autoplaylists are synced every 20 minutes. You can disable periodic syncing or change the schedule in the settings menu.
 
-Alternatively, you can manually control syncing by setting your sync period setting to zero and clicking the "sync now" button from time to time. To manually sync a single playlist, open it and hit "save".
+Syncs can also be triggered manually. Pressing the "save" button will always sync the individual playlist. There's also a button in the syncing menu to sync all playlists.
 
 ##### What happens if I use the extension from more than one place?
 
