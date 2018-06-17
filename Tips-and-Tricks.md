@@ -2,7 +2,7 @@ This page breaks down some of the advanced features or use-cases of the extensio
 
 ## Random Sorting
 
-Random sorting shuffles tracks differently each time the Google Music tab is reloaded.
+Random sorting shuffles tracks differently each time the Google Music tab is reloaded. The ordering can also be reset manually from the syncing menu.
 
 Alone, this isn't very useful: you could just shuffle during playback instead. However, random sorting becomes very powerful when combined with a limit or other sorts.
 
