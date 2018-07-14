@@ -22,6 +22,16 @@ To do this:
 * check "enabled" again
 * refresh any existing Google Music tabs
 
+##### Refreshing your auth token
+
+When you accept the OAuth prompt during installation, Google gives Autoplaylists a token representing the granted permissions. Sometimes, the local copy of this token can become corrupt, which prevents Autoplaylists from interacting with your library.
+
+Usually, clicking the extension icon is enough to fix this, since Autoplaylists will detect the problem and re-prompt for authorization. In some cases, though, it may need to be manually revoked first. To do this:
+* navigate to chrome://identity-internals
+* look for an entry for Autoplaylists
+* if it exists, click the "revoke" button beneath the "Scopes" row
+* then, open/refresh a Google Music tab, click the extension button, and accept the auth prompt
+
 ##### Manually making queries
 
 There's a hidden interface that lets you execute a custom query against your library.
