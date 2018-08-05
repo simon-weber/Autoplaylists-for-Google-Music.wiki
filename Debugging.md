@@ -1,5 +1,22 @@
 Since this extension is an unofficial client, things can sometimes break unexpectedly. This page can help you figure out what's going wrong.
 
+##### Handling syncing failures or an overloaded account
+
+When the extension syncs too many changes too quickly, it can cause problems on Google's end. This can cause a variety of symptoms, including:
+
+* new autoplaylists not appearing in Google Music
+* existing autoplaylists not being updated in Google Music
+* "couldn't open the playlist" messages on the Google Music web or mobile app
+* a "syncing has been temporarily disabled" message in the extension
+
+Usually this is a temporary problem that solves itself when Google recovers. If you're seeing it frequently, though, here are some things that can reduce the load on Google:
+
+* from the extension settings page, increase your sync period and enable change batching
+* switch from random ordering - which causes lots of reordering requests - to a more stable ordering, then shuffle from inside Google Music instead
+* add a limit to large autoplaylists that change frequently
+
+Finally, you can consider temporarily disabling periodic syncing (by setting your sync period to 0) and only syncing manually. If you're still seeing problems after a few days of this, [reach out](https://github.com/simon-weber/Autoplaylists-for-Google-Music/wiki) and I'll take a look.
+
 ##### Viewing your logs
 
 The extension logs all sorts of useful information while running. To check the logs:
