@@ -63,12 +63,10 @@ Visit Google Payment's [subscription page](https://payments.google.com/payments/
 ##### What am I authorizing the extension to do when I install it?
 
 The [extension manifest](https://github.com/simon-weber/Autoplaylists-for-Google-Music/blob/master/src/manifest.json) will prompt you for access to:
-* your Google Play Music library, play.google.com/music and googleapis.com: to update playlists on your behalf.
-* your Chrome Extensions: to tell if you're a paying user.
+* your Google Play Music library, play.google.com/music and googleapis.com/sj/: to update playlists on your behalf.
+* your Chrome Extensions and googleapis.com/chromewebstore/: to tell if you're a paying user.
 * your Google id and email: to group error reports by user. I will never use this for anything but grouping errors.
 * store data on your computer: to persist your playlist definitions and settings, as well as cache your library locally.
-* google-analytics.com: to report anonymous usage information. This is explained in detail [below](#do-you-send-any-of-my-information-to-third-parties).
-* access your browsing activity: to allow the extension to detect if you have Google Music tabs open. This does **not** allow the extension to access your history. See [Google's docs](https://developer.chrome.com/extensions/permission_warnings) for more details.
 
 ##### How do you access my Google Music library?
 
