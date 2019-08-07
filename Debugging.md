@@ -41,7 +41,7 @@ To do this:
 
 ##### Refreshing your auth token
 
-When you accept the OAuth prompt during installation, Google gives Autoplaylists a token representing the granted permissions. Sometimes, the local copy of this token can become corrupt, which prevents Autoplaylists from interacting with your library.
+When you accept the OAuth prompt during installation, Google gives Autoplaylists a token representing the granted permissions. Sometimes, the local copy of this token can become corrupt, which prevents Autoplaylists from interacting with your library or checking whether you bought a license.
 
 Usually, clicking the extension icon is enough to fix this, since Autoplaylists will detect the problem and re-prompt for authorization. In some cases, though, it may need to be manually revoked first. To do this:
 * navigate to chrome://identity-internals
